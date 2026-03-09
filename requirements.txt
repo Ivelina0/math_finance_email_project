@@ -1,0 +1,55 @@
+# Core data science
+pandas
+numpy
+scipy
+scikit-learn
+statsmodels
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Notebooks and interactive work
+jupyterlab
+ipykernel
+
+# Data I/O
+pyarrow
+openpyxl
+
+# Email parsing and cleaning
+mail-parser
+eml-parser
+beautifulsoup4
+lxml
+html2text
+chardet
+python-dateutil
+pendulum
+arrow
+holidays
+pytz
+tzdata
+
+# Text cleaning / NLP helpers
+regex
+ftfy
+Unidecode
+rapidfuzz
+nltk
+spacy
+gensim
+textblob
+wordcloud
+
+# Utilities
+tqdm
+
+# Data storage / databases
+sqlalchemy
+duckdb
+tables
+zarr
+pymongo
+redis

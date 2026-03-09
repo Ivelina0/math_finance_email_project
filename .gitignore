@@ -1,0 +1,5 @@
+# Ignore raw EML data files
+raw_data_back_to23_09_2024/
+
+# Ignore local virtual environment
+.venv/
